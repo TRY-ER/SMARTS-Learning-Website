@@ -1,0 +1,1027 @@
+[
+  {
+    "id": 1,
+    "name": "Methane",
+    "smiles": "C"
+  },
+  {
+    "id": 2,
+    "name": "Ethane",
+    "smiles": "CC"
+  },
+  {
+    "id": 3,
+    "name": "Propane",
+    "smiles": "CCC"
+  },
+  {
+    "id": 4,
+    "name": "Butane",
+    "smiles": "CCCC"
+  },
+  {
+    "id": 5,
+    "name": "Pentane",
+    "smiles": "CCCCC"
+  },
+  {
+    "id": 6,
+    "name": "Hexane",
+    "smiles": "CCCCCC"
+  },
+  {
+    "id": 7,
+    "name": "Heptane",
+    "smiles": "CCCCCCC"
+  },
+  {
+    "id": 8,
+    "name": "Octane",
+    "smiles": "CCCCCCCC"
+  },
+  {
+    "id": 9,
+    "name": "Nonane",
+    "smiles": "CCCCCCCCC"
+  },
+  {
+    "id": 10,
+    "name": "Decane",
+    "smiles": "CCCCCCCCCC"
+  },
+  {
+    "id": 11,
+    "name": "Ethene",
+    "smiles": "C=C"
+  },
+  {
+    "id": 12,
+    "name": "Propene",
+    "smiles": "CC=C"
+  },
+  {
+    "id": 13,
+    "name": "1-Butene",
+    "smiles": "CCC=C"
+  },
+  {
+    "id": 14,
+    "name": "cis-2-Butene",
+    "smiles": "CC/C=C\\C"
+  },
+  {
+    "id": 15,
+    "name": "trans-2-Butene",
+    "smiles": "CC/C=C/C"
+  },
+  {
+    "id": 16,
+    "name": "1-Pentene",
+    "smiles": "CCCC=C"
+  },
+  {
+    "id": 17,
+    "name": "Isoprene",
+    "smiles": "CC(=C)C=C"
+  },
+  {
+    "id": 18,
+    "name": "Ethyne",
+    "smiles": "C#C"
+  },
+  {
+    "id": 19,
+    "name": "Propyne",
+    "smiles": "CC#C"
+  },
+  {
+    "id": 20,
+    "name": "1-Butyne",
+    "smiles": "CCC#C"
+  },
+  {
+    "id": 21,
+    "name": "Benzene",
+    "smiles": "c1ccccc1"
+  },
+  {
+    "id": 22,
+    "name": "Toluene",
+    "smiles": "Cc1ccccc1"
+  },
+  {
+    "id": 23,
+    "name": "Ethylbenzene",
+    "smiles": "CCc1ccccc1"
+  },
+  {
+    "id": 24,
+    "name": "o-Xylene",
+    "smiles": "Cc1ccccc1C"
+  },
+  {
+    "id": 25,
+    "name": "m-Xylene",
+    "smiles": "Cc1ccccc(C)c1"
+  },
+  {
+    "id": 26,
+    "name": "p-Xylene",
+    "smiles": "Cc1ccc(C)cc1"
+  },
+  {
+    "id": 27,
+    "name": "Styrene",
+    "smiles": "C=CC1=CC=CC=C1"
+  },
+  {
+    "id": 28,
+    "name": "Naphthalene",
+    "smiles": "c1ccc2ccccc2c1"
+  },
+  {
+    "id": 29,
+    "name": "Anthracene",
+    "smiles": "c1ccc2cc3ccccc3cc2c1"
+  },
+  {
+    "id": 30,
+    "name": "Phenanthrene",
+    "smiles": "c1ccc2c3ccccc3cc2c1"
+  },
+  {
+    "id": 31,
+    "name": "Methanol",
+    "smiles": "CO"
+  },
+  {
+    "id": 32,
+    "name": "Ethanol",
+    "smiles": "CCO"
+  },
+  {
+    "id": 33,
+    "name": "1-Propanol",
+    "smiles": "CCCO"
+  },
+  {
+    "id": 34,
+    "name": "2-Propanol",
+    "smiles": "CC(C)O"
+  },
+  {
+    "id": 35,
+    "name": "1-Butanol",
+    "smiles": "CCCCO"
+  },
+  {
+    "id": 36,
+    "name": "tert-Butanol",
+    "smiles": "CC(C)(C)O"
+  },
+  {
+    "id": 37,
+    "name": "Cyclohexanol",
+    "smiles": "C1CCCCC1O"
+  },
+  {
+    "id": 38,
+    "name": "Benzyl alcohol",
+    "smiles": "Cc1ccccc1O"
+  },
+  {
+    "id": 39,
+    "name": "Phenol",
+    "smiles": "Oc1ccccc1"
+  },
+  {
+    "id": 40,
+    "name": "Catechol",
+    "smiles": "Oc1ccccc1O"
+  },
+  {
+    "id": 41,
+    "name": "Resorcinol",
+    "smiles": "Oc1cc(O)ccc1"
+  },
+  {
+    "id": 42,
+    "name": "Hydroquinone",
+    "smiles": "Oc1ccc(O)cc1"
+  },
+  {
+    "id": 43,
+    "name": "Dimethyl ether",
+    "smiles": "COC"
+  },
+  {
+    "id": 44,
+    "name": "Diethyl ether",
+    "smiles": "CCOCC"
+  },
+  {
+    "id": 45,
+    "name": "Anisole",
+    "smiles": "COc1ccccc1"
+  },
+  {
+    "id": 46,
+    "name": "Phenetole",
+    "smiles": "CCOc1ccccc1"
+  },
+  {
+    "id": 47,
+    "name": "Tetrahydrofuran",
+    "smiles": "C1CCOC1"
+  },
+  {
+    "id": 48,
+    "name": "1,4-Dioxane",
+    "smiles": "C1COCCO1"
+  },
+  {
+    "id": 49,
+    "name": "Methanethiol",
+    "smiles": "CS"
+  },
+  {
+    "id": 50,
+    "name": "Ethanethiol",
+    "smiles": "CCS"
+  },
+  {
+    "id": 51,
+    "name": "1-Propanethiol",
+    "smiles": "CCCS"
+  },
+  {
+    "id": 52,
+    "name": "Thiophenol",
+    "smiles": "Sc1ccccc1"
+  },
+  {
+    "id": 53,
+    "name": "Dimethyl sulfide",
+    "smiles": "CSC"
+  },
+  {
+    "id": 54,
+    "name": "Dimethyl disulfide",
+    "smiles": "CSSC"
+  },
+  {
+    "id": 55,
+    "name": "Formaldehyde",
+    "smiles": "C=O"
+  },
+  {
+    "id": 56,
+    "name": "Acetaldehyde",
+    "smiles": "CC=O"
+  },
+  {
+    "id": 57,
+    "name": "Propionaldehyde",
+    "smiles": "CCC=O"
+  },
+  {
+    "id": 58,
+    "name": "Butyraldehyde",
+    "smiles": "CCCC=O"
+  },
+  {
+    "id": 59,
+    "name": "Benzaldehyde",
+    "smiles": "Cc1ccccc1C=O"
+  },
+  {
+    "id": 60,
+    "name": "Cinnamaldehyde",
+    "smiles": "C=CCC=Oc1ccccc1"
+  },
+  {
+    "id": 61,
+    "name": "Acetone",
+    "smiles": "CC(=O)C"
+  },
+  {
+    "id": 62,
+    "name": "2-Butanone",
+    "smiles": "CCC(=O)C"
+  },
+  {
+    "id": 63,
+    "name": "Cyclohexanone",
+    "smiles": "C1CCCCC1=O"
+  },
+  {
+    "id": 64,
+    "name": "Acetophenone",
+    "smiles": "CC(=O)c1ccccc1"
+  },
+  {
+    "id": 65,
+    "name": "Benzophenone",
+    "smiles": "Cc1ccccc1C(=O)c2ccccc2"
+  },
+  {
+    "id": 66,
+    "name": "Formic acid",
+    "smiles": "C(=O)O"
+  },
+  {
+    "id": 67,
+    "name": "Acetic acid",
+    "smiles": "CC(=O)O"
+  },
+  {
+    "id": 68,
+    "name": "Propionic acid",
+    "smiles": "CCC(=O)O"
+  },
+  {
+    "id": 69,
+    "name": "Butyric acid",
+    "smiles": "CCCC(=O)O"
+  },
+  {
+    "id": 70,
+    "name": "Valeric acid",
+    "smiles": "CCCCC(=O)O"
+  },
+  {
+    "id": 71,
+    "name": "Benzoic acid",
+    "smiles": "Cc1ccccc1C(=O)O"
+  },
+  {
+    "id": 72,
+    "name": "Salicylic acid",
+    "smiles": "Oc1ccccc1C(=O)O"
+  },
+  {
+    "id": 73,
+    "name": "Aspirin",
+    "smiles": "CC(=O)Oc1ccccc1C(=O)O"
+  },
+  {
+    "id": 74,
+    "name": "Methyl formate",
+    "smiles": "COC=O"
+  },
+  {
+    "id": 75,
+    "name": "Methyl acetate",
+    "smiles": "CC(=O)OC"
+  },
+  {
+    "id": 76,
+    "name": "Ethyl acetate",
+    "smiles": "CC(=O)OCC"
+  },
+  {
+    "id": 77,
+    "name": "Propyl acetate",
+    "smiles": "CCC(=O)OCC"
+  },
+  {
+    "id": 78,
+    "name": "Butyl acetate",
+    "smiles": "CCCC(=O)OCC"
+  },
+  {
+    "id": 79,
+    "name": "Isopropyl acetate",
+    "smiles": "CC(=O)OC(C)C"
+  },
+  {
+    "id": 80,
+    "name": "Vinyl acetate",
+    "smiles": "C=COC(=O)C"
+  },
+  {
+    "id": 81,
+    "name": "Phenyl acetate",
+    "smiles": "Cc1ccccc1OC(=O)C"
+  },
+  {
+    "id": 82,
+    "name": "Methyl methacrylate",
+    "smiles": "CC(=C)C(=O)OC"
+  },
+  {
+    "id": 83,
+    "name": "Ethyl methacrylate",
+    "smiles": "CC(=C)C(=O)OCC"
+  },
+  {
+    "id": 84,
+    "name": "Acrylamide",
+    "smiles": "C=CC(=O)N"
+  },
+  {
+    "id": 85,
+    "name": "Methacrylamide",
+    "smiles": "CC(=C)C(=O)N"
+  },
+  {
+    "id": 86,
+    "name": "Formamide",
+    "smiles": "C(=O)N"
+  },
+  {
+    "id": 87,
+    "name": "Acetamide",
+    "smiles": "CC(=O)N"
+  },
+  {
+    "id": 88,
+    "name": "Propionamide",
+    "smiles": "CCC(=O)N"
+  },
+  {
+    "id": 89,
+    "name": "Benzamide",
+    "smiles": "Cc1ccccc1C(=O)N"
+  },
+  {
+    "id": 90,
+    "name": "Urea",
+    "smiles": "C(=O)(N)N"
+  },
+  {
+    "id": 91,
+    "name": "Methylamine",
+    "smiles": "CN"
+  },
+  {
+    "id": 92,
+    "name": "Ethylamine",
+    "smiles": "CCN"
+  },
+  {
+    "id": 93,
+    "name": "Propylamine",
+    "smiles": "CCCN"
+  },
+  {
+    "id": 94,
+    "name": "Butylamine",
+    "smiles": "CCCCN"
+  },
+  {
+    "id": 95,
+    "name": "Isobutylamine",
+    "smiles": "CC(C)CN"
+  },
+  {
+    "id": 96,
+    "name": "sec-Butylamine",
+    "smiles": "CCC(C)N"
+  },
+  {
+    "id": 97,
+    "name": "tert-Butylamine",
+    "smiles": "CC(C)(C)N"
+  },
+  {
+    "id": 98,
+    "name": "Aniline",
+    "smiles": "Nc1ccccc1"
+  },
+  {
+    "id": 99,
+    "name": "N-Methylaniline",
+    "smiles": "CNc1ccccc1"
+  },
+  {
+    "id": 100,
+    "name": "N,N-Dimethylaniline",
+    "smiles": "CN(C)c1ccccc1"
+  },
+  {
+    "id": 101,
+    "name": "Indole",
+    "smiles": "c1ccc2[nH]ccc2c1"
+  },
+  {
+    "id": 102,
+    "name": "Purine",
+    "smiles": "c1[nH]cnc2ncnc12"
+  },
+  {
+    "id": 103,
+    "name": "Quinoline",
+    "smiles": "c1ccc2ncccc2c1"
+  },
+  {
+    "id": 104,
+    "name": "Isoquinoline",
+    "smiles": "c1ccc2cnccc2c1"
+  },
+  {
+    "id": 105,
+    "name": "Pyrimidine",
+    "smiles": "c1cncnc1"
+  },
+  {
+    "id": 106,
+    "name": "Pyrazine",
+    "smiles": "c1cnccn1"
+  },
+  {
+    "id": 107,
+    "name": "Pyridazine",
+    "smiles": "c1ccnnc1"
+  },
+  {
+    "id": 108,
+    "name": "1,3,5-Triazine",
+    "smiles": "c1ncncn1"
+  },
+  {
+    "id": 109,
+    "name": "1H-Tetrazole",
+    "smiles": "c1nnn[nH]1"
+  },
+  {
+    "id": 110,
+    "name": "Imidazole",
+    "smiles": "c1c[nH]cn1"
+  },
+  {
+    "id": 111,
+    "name": "Thiazole",
+    "smiles": "c1ccsn1"
+  },
+  {
+    "id": 112,
+    "name": "Oxazole",
+    "smiles": "c1ccon1"
+  },
+  {
+    "id": 113,
+    "name": "Isoxazole",
+    "smiles": "c1ccno1"
+  },
+  {
+    "id": 114,
+    "name": "Benzimidazole",
+    "smiles": "c1ccc2[nH]cnc2c1"
+  },
+  {
+    "id": 115,
+    "name": "Benzothiazole",
+    "smiles": "c1ccc2scnc2c1"
+  },
+  {
+    "id": 116,
+    "name": "Benzoxazole",
+    "smiles": "c1ccc2ocnc2c1"
+  },
+  {
+    "id": 117,
+    "name": "Pteridine",
+    "smiles": "c1ncc2ncncc2n1"
+  },
+  {
+    "id": 118,
+    "name": "Acridine",
+    "smiles": "c1ccc2cc3ccccc3nc2c1"
+  },
+  {
+    "id": 119,
+    "name": "Phenazine",
+    "smiles": "c1ccc2nc3ccccc3nc2c1"
+  },
+  {
+    "id": 120,
+    "name": "Phenothiazine",
+    "smiles": "c1ccc2nc3ccccc3sc2c1"
+  },
+  {
+    "id": 121,
+    "name": "Adamantane",
+    "smiles": "C1C2CC3CC1CC(C2)C3"
+  },
+  {
+    "id": 122,
+    "name": "Norbornane",
+    "smiles": "C1CC2CCC1C2"
+  },
+  {
+    "id": 123,
+    "name": "Norbornene",
+    "smiles": "C1CC2C=CC1C2"
+  },
+  {
+    "id": 124,
+    "name": "Cubane",
+    "smiles": "C12C3C4C1C5C2C3C45"
+  },
+  {
+    "id": 125,
+    "name": "Bullvalene",
+    "smiles": "C1=CC2C=CC3C(C=C1)C23"
+  },
+  {
+    "id": 126,
+    "name": "Spiro[4.5]decane",
+    "smiles": "C1CCC2(CC1)CCCCC2"
+  },
+  {
+    "id": 127,
+    "name": "Camphor",
+    "smiles": "CC1(C)C2CCC1(C)C(=O)C2"
+  },
+  {
+    "id": 128,
+    "name": "alpha-Pinene",
+    "smiles": "CC1=CCC2CC1C2(C)C"
+  },
+  {
+    "id": 129,
+    "name": "Camphene",
+    "smiles": "C=C1C2CCC(C2)C1(C)C"
+  },
+  {
+    "id": 130,
+    "name": "Quadricyclane",
+    "smiles": "C1C2C3C4C1C3C24"
+  },
+  {
+    "id": 131,
+    "name": "Prismane",
+    "smiles": "C12C3C4C1C4C23"
+  },
+  {
+    "id": 132,
+    "name": "Housane",
+    "smiles": "C1CC2C1C2"
+  },
+  {
+    "id": 133,
+    "name": "Ibuprofen",
+    "smiles": "CC(C)Cc1ccc(cc1)C(C)C(=O)O"
+  },
+  {
+    "id": 134,
+    "name": "Paracetamol",
+    "smiles": "CC(=O)Nc1ccc(O)cc1"
+  },
+  {
+    "id": 135,
+    "name": "Morphine",
+    "smiles": "CN1CCC23C4C1CC5=C2C(=C(C=C5)O)OC3C(C=C4)O"
+  },
+  {
+    "id": 136,
+    "name": "Codeine",
+    "smiles": "COC1=C2O[C@H]3[C@H]4C=C[C@H](O)[C@@H]5[C@@]43CCN(C)[C@H]5CC2=CC=C1"
+  },
+  {
+    "id": 137,
+    "name": "Theobromine",
+    "smiles": "Cn1cnc2c1c(=O)[nH]c(=O)n2C"
+  },
+  {
+    "id": 138,
+    "name": "Caffeine",
+    "smiles": "Cn1cnc2c1c(=O)n(C)c(=O)n2C"
+  },
+  {
+    "id": 139,
+    "name": "Nicotine",
+    "smiles": "CN1CCCC1c2cccnc2"
+  },
+  {
+    "id": 140,
+    "name": "Cocaine",
+    "smiles": "CN1[C@H]2CC[C@@H]1[C@H](C(=O)OC)[C@@H](OC(=O)c3ccccc3)C2"
+  },
+  {
+    "id": 141,
+    "name": "Quinine",
+    "smiles": "COC1=CC=C2C(=C1)N=CC=C2C(O)C3CC4CCN3CC4C=C"
+  },
+  {
+    "id": 142,
+    "name": "Strychnine",
+    "smiles": "O=C1CC2=CCOC3CC4C5CC6=CC=CC=C6N5C1C234"
+  },
+  {
+    "id": 143,
+    "name": "Artemisinin",
+    "smiles": "CC1CCC23C(C(=O)OC2(O3)C)OC4C1CCC4(C)OO"
+  },
+  {
+    "id": 144,
+    "name": "Cholesterol",
+    "smiles": "CC(C)CCCC(C)C1CCC2C1(CCC3C2CC=C4C3(CCC(C4)O)C)C"
+  },
+  {
+    "id": 145,
+    "name": "Testosterone",
+    "smiles": "CC12CCC3C(C1CCC2O)CCC4=CC(=O)CCC34C"
+  },
+  {
+    "id": 146,
+    "name": "Estradiol",
+    "smiles": "CC12CCC3C(C1CCC2O)CCC4=C3C=CC(=C4)O"
+  },
+  {
+    "id": 147,
+    "name": "Cortisone",
+    "smiles": "CC12CCC3C(C1(CCC2(=O)CO)O)CCC4=CC(=O)CCC34C"
+  },
+  {
+    "id": 148,
+    "name": "Progesterone",
+    "smiles": "CC(=O)C1CCC2C1(CCC3C2CCC4=CC(=O)CCC34C)C"
+  },
+  {
+    "id": 149,
+    "name": "Dopamine",
+    "smiles": "c1cc(c(cc1CCN)O)O"
+  },
+  {
+    "id": 150,
+    "name": "Serotonin",
+    "smiles": "NCCc1c[nH]c2ccc(O)cc12"
+  },
+  {
+    "id": 151,
+    "name": "Melatonin",
+    "smiles": "CC(=O)NCCc1c[nH]c2ccc(OC)cc12"
+  },
+  {
+    "id": 152,
+    "name": "Glycine",
+    "smiles": "C(C(=O)O)N"
+  },
+  {
+    "id": 153,
+    "name": "L-Alanine",
+    "smiles": "C[C@@H](C(=O)O)N"
+  },
+  {
+    "id": 154,
+    "name": "L-Serine",
+    "smiles": "C([C@@H](C(=O)O)N)O"
+  },
+  {
+    "id": 155,
+    "name": "L-Threonine",
+    "smiles": "C[C@H]([C@@H](C(=O)O)N)O"
+  },
+  {
+    "id": 156,
+    "name": "L-Cysteine",
+    "smiles": "C([C@@H](C(=O)O)N)S"
+  },
+  {
+    "id": 157,
+    "name": "L-Valine",
+    "smiles": "CC(C)[C@@H](C(=O)O)N"
+  },
+  {
+    "id": 158,
+    "name": "L-Leucine",
+    "smiles": "CC(C)C[C@@H](C(=O)O)N"
+  },
+  {
+    "id": 159,
+    "name": "L-Isoleucine",
+    "smiles": "CC[C@H](C)[C@@H](C(=O)O)N"
+  },
+  {
+    "id": 160,
+    "name": "L-Methionine",
+    "smiles": "CSCC[C@@H](C(=O)O)N"
+  },
+  {
+    "id": 161,
+    "name": "L-Proline",
+    "smiles": "C1C[C@H](NC1)C(=O)O"
+  },
+  {
+    "id": 162,
+    "name": "L-Phenylalanine",
+    "smiles": "c1ccc(cc1)C[C@@H](C(=O)O)N"
+  },
+  {
+    "id": 163,
+    "name": "L-Tyrosine",
+    "smiles": "c1cc(ccc1C[C@@H](C(=O)O)N)O"
+  },
+  {
+    "id": 164,
+    "name": "L-Tryptophan",
+    "smiles": "c1ccc2c(c1)c(c[nH]2)C[C@@H](C(=O)O)N"
+  },
+  {
+    "id": 165,
+    "name": "L-Aspartic acid",
+    "smiles": "C([C@@H](C(=O)O)N)C(=O)O"
+  },
+  {
+    "id": 166,
+    "name": "L-Glutamic acid",
+    "smiles": "C(CC(=O)O)[C@@H](C(=O)O)N"
+  },
+  {
+    "id": 167,
+    "name": "L-Asparagine",
+    "smiles": "C([C@@H](C(=O)O)N)C(=O)N"
+  },
+  {
+    "id": 168,
+    "name": "L-Glutamine",
+    "smiles": "C(CC(=O)N)[C@@H](C(=O)O)N"
+  },
+  {
+    "id": 169,
+    "name": "L-Histidine",
+    "smiles": "c1[nH]cnc1C[C@@H](C(=O)O)N"
+  },
+  {
+    "id": 170,
+    "name": "L-Lysine",
+    "smiles": "C(CCN)C[C@@H](C(=O)O)N"
+  },
+  {
+    "id": 171,
+    "name": "L-Arginine",
+    "smiles": "C(CC[C@@H](C(=O)O)N)CNC(=N)N"
+  },
+  {
+    "id": 172,
+    "name": "D-Glucose",
+    "smiles": "C([C@@H]1[C@H]([C@@H]([C@H](C(O1)O)O)O)O)O"
+  },
+  {
+    "id": 173,
+    "name": "D-Fructose",
+    "smiles": "C([C@@H]1[C@H]([C@@H](C(O1)(CO)O)O)O)O"
+  },
+  {
+    "id": 174,
+    "name": "D-Galactose",
+    "smiles": "C([C@@H]1[C@@H]([C@@H]([C@H](C(O1)O)O)O)O)O"
+  },
+  {
+    "id": 175,
+    "name": "D-Mannose",
+    "smiles": "C([C@@H]1[C@H]([C@@H]([C@@H](C(O1)O)O)O)O)O"
+  },
+  {
+    "id": 176,
+    "name": "D-Ribose",
+    "smiles": "C([C@@H]1[C@H]([C@H](C(O1)O)O)O)O"
+  },
+  {
+    "id": 177,
+    "name": "Sucrose",
+    "smiles": "C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@]2([C@H]([C@@H]([C@H](O2)CO)O)O)CO)O)O)O)O"
+  },
+  {
+    "id": 178,
+    "name": "Lactose",
+    "smiles": "C([C@@H]1[C@@H]([C@@H]([C@H]([C@@H](O1)O[C@@H]2[C@H](O[C@H]([C@@H]([C@H]2O)O)O)CO)O)O)O)O"
+  },
+  {
+    "id": 179,
+    "name": "Adenosine",
+    "smiles": "c1nc(c2c(n1)n(cn2)C3C(C(C(O3)CO)O)O)N"
+  },
+  {
+    "id": 180,
+    "name": "Guanosine",
+    "smiles": "c1nc2c(n1C3C(C(C(O3)CO)O)O)N=C(NC2=O)N"
+  },
+  {
+    "id": 181,
+    "name": "Cytidine",
+    "smiles": "c1cn(c(=O)nc1N)C2C(C(C(O2)CO)O)O"
+  },
+  {
+    "id": 182,
+    "name": "Uridine",
+    "smiles": "c1cn(c(=O)[nH]c1=O)C2C(C(C(O2)CO)O)O"
+  },
+  {
+    "id": 183,
+    "name": "Thymidine",
+    "smiles": "Cc1cn(c(=O)[nH]c1=O)C2CC(C(O2)CO)O"
+  },
+  {
+    "id": 184,
+    "name": "Ascorbic acid",
+    "smiles": "C(C(C1C(=C(C(=O)O1)O)O)O)O"
+  },
+  {
+    "id": 185,
+    "name": "Dimethyl sulfoxide",
+    "smiles": "CS(=O)C"
+  },
+  {
+    "id": 186,
+    "name": "Sulfolane",
+    "smiles": "C1CCS(=O)(=O)C1"
+  },
+  {
+    "id": 187,
+    "name": "Thiophene",
+    "smiles": "c1ccsc1"
+  },
+  {
+    "id": 188,
+    "name": "Pyrrole",
+    "smiles": "c1cc[nH]c1"
+  },
+  {
+    "id": 189,
+    "name": "Furan",
+    "smiles": "c1ccoc1"
+  },
+  {
+    "id": 190,
+    "name": "Tetrahydrothiophene",
+    "smiles": "C1CCSC1"
+  },
+  {
+    "id": 191,
+    "name": "Triphenylphosphine",
+    "smiles": "c1ccc(cc1)P(c2ccccc2)c3ccccc3"
+  },
+  {
+    "id": 192,
+    "name": "Cyanuric acid",
+    "smiles": "c1(=O)[nH]c(=O)[nH]c(=O)[nH]1"
+  },
+  {
+    "id": 193,
+    "name": "Melamine",
+    "smiles": "c1(n=c(n=c(n1)N)N)N"
+  },
+  {
+    "id": 194,
+    "name": "Uric acid",
+    "smiles": "c12c([nH]c(=O)[nH]1)nc(=O)[nH]c2=O"
+  },
+  {
+    "id": 195,
+    "name": "Barbituric acid",
+    "smiles": "C1C(=O)NC(=O)NC1=O"
+  },
+  {
+    "id": 196,
+    "name": "Guanine",
+    "smiles": "c1nc2c(n1)c(=O)[nH]c(n2)N"
+  },
+  {
+    "id": 197,
+    "name": "Cytosine",
+    "smiles": "c1cnc(=O)nc1N"
+  },
+  {
+    "id": 198,
+    "name": "Thymine",
+    "smiles": "Cc1c[nH]c(=O)[nH]c1=O"
+  },
+  {
+    "id": 199,
+    "name": "Uracil",
+    "smiles": "c1c[nH]c(=O)[nH]c1=O"
+  },
+  {
+    "id": 200,
+    "name": "Adenine",
+    "smiles": "c1nc2c(n1)c(ncn2)N"
+  },
+  {
+    "id": 201,
+    "name": "Penicillin G",
+    "smiles": "CC1(C(N2C(S1)C(C2=O)NC(=O)Cc3ccccc3)C(=O)O)C"
+  },
+  {
+    "id": 202,
+    "name": "Tetracycline",
+    "smiles": "CC1(C2CC3C(C(=O)C(=C(N)O)C(=O)C3(O)C(=O)C2=C(O)c4c1cccc4O)N(C)C)O"
+  },
+  {
+    "id": 203,
+    "name": "Doxorubicin",
+    "smiles": "COC1=C2C3=C(C(=C1)O)C(=O)C4=C(C3=O)C(CC(C4)(C(=O)CO)O)OC5CC(C(C(O5)C)N)O"
+  },
+  {
+    "id": 204,
+    "name": "Omeprazole",
+    "smiles": "Cc1cncc(c1C)S(=O)Cc2nc3ccc(cc3[nH]2)OC"
+  },
+  {
+    "id": 205,
+    "name": "Sildenafil",
+    "smiles": "CCCC1=NN(C2=C1N=C(NC2=O)C3=C(C=CC(=C3)S(=O)(=O)N4CCN(CC4)C)OCC)C"
+  }
+]

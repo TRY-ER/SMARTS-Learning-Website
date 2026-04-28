@@ -1,0 +1,195 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <h2 class="mb-4">Reaction Transformations</h2>
+        <p class="text-muted">Learn about Reaction SMARTS by testing transformations interactively or screening against our compound library.</p>
+        
+        <div class="card shadow-sm mb-5">
+            <div class="card-header bg-white">
+                <h4 class="mb-0">Interactive Simulator</h4>
+            </div>
+            <div class="card-body">
+                <form id="simulator-form" onsubmit="runSimulator(event)">
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label for="sim-reactant" class="form-label">Reactant SMILES</label>
+                            <textarea class="form-control text-monospace" id="sim-reactant" placeholder="e.g., c1ccccc1 or CC(=O)O.CCO" rows="3" required></textarea>
+                            <div class="form-text">Separate multiple reactants with a dot (<b>.</b>)</div>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="sim-reaction" class="form-label">Reaction SMARTS</label>
+                            <textarea class="form-control text-monospace" id="sim-reaction" placeholder="e.g., [Reactants]>>[Products]" rows="3" required></textarea>
+                        </div>
+                    </div>
+                    <div class="mb-3 form-text">
+                        <strong>Demo Pairs:</strong> 
+                        <a href="#" class="text-decoration-none border-bottom" onclick="fillSimAndRun('c1ccccc1', '[cH:1]>>[c:1][N+](=O)[O-]'); return false;">Benzene Nitration</a> |
+                        <a href="#" class="text-decoration-none border-bottom" onclick="fillSimAndRun('CC(C)O', '[CH2,CH:1][OH]>>[C:1]=O'); return false;">Isopropanol Oxidation</a> |
+                        <a href="#" class="text-decoration-none border-bottom" onclick="fillSimAndRun('CC(=O)O.CCO', '[CX3:1](=[O:2])[OX2H1].[OX2H1:3][CX4:4]>>[CX3:1](=[O:2])[OX2:3][CX4:4]'); return false;">Esterification (Multi-Reactant)</a> |
+                        <a href="#" class="text-decoration-none border-bottom" onclick="fillSimAndRun('CC(=O)OCC', '[O:1]=[C:2][O:3][C:4]>>[O:1]=[C:2][OH].[OH:3][C:4]'); return false;">Ethyl Acetate Hydrolysis</a>
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="sim-btn">Simulate Reaction</button>
+                </form>
+
+                <div id="sim-error" class="alert alert-danger mt-3 d-none"></div>
+
+                <div id="sim-results" class="mt-4 p-3 border rounded bg-light d-none">
+                    <h5 class="mb-3">Reaction Output</h5>
+                    <div class="d-flex align-items-center flex-wrap gap-4" id="sim-display">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card shadow-sm mb-5">
+            <div class="card-header bg-white">
+                <h4 class="mb-0">Reaction Library Reference</h4>
+            </div>
+            <div class="card-body">
+                <p>Use these common chemical transformations for testing and learning. Copy the Reaction SMARTS into the simulator above.</p>
+                <div class="table-responsive">
+                    <table class="table table-hover table-bordered">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Transformation</th>
+                                <th>Reaction SMARTS</th>
+                                <th>Description</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Aromatic Nitration</strong></td>
+                                <td class="text-monospace text-muted small">[cH:1]>>[c:1][N+](=O)[O-]</td>
+                                <td>Adding a nitro group to an aromatic ring.</td>
+                                <td class="text-center"><button class="btn btn-sm btn-outline-primary" title="Try It" onclick="fillSimAndRun('c1ccccc1', '[cH:1]>>[c:1][N+](=O)[O-]')"><i class="bi bi-play-fill"></i></button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Oxidation (Primary Alcohol &rarr; Aldehyde)</strong></td>
+                                <td class="text-monospace text-muted small">[CH2:1][OH]>>[CH:1]=O</td>
+                                <td>Oxidation from a primary alcohol to an aldehyde.</td>
+                                <td class="text-center"><button class="btn btn-sm btn-outline-primary" title="Try It" onclick="fillSimAndRun('CCO', '[CH2:1][OH]>>[CH:1]=O')"><i class="bi bi-play-fill"></i></button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Hydrolysis of Esters</strong></td>
+                                <td class="text-monospace text-muted small">[O:1]=[C:2][O:3][C:4]>>[O:1]=[C:2][OH].[OH:3][C:4]</td>
+                                <td>Ester hydrolysis to carboxylic acid and alcohol.</td>
+                                <td class="text-center"><button class="btn btn-sm btn-outline-primary" title="Try It" onclick="fillSimAndRun('CC(=O)OCC', '[O:1]=[C:2][O:3][C:4]>>[O:1]=[C:2][OH].[OH:3][C:4]')"><i class="bi bi-play-fill"></i></button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Alkene Hydrogenation</strong></td>
+                                <td class="text-monospace text-muted small">[C:1]=[C:2]>>[C:1][C:2]</td>
+                                <td>Converting an alkene to an alkane by adding hydrogen.</td>
+                                <td class="text-center"><button class="btn btn-sm btn-outline-primary" title="Try It" onclick="fillSimAndRun('C=C', '[C:1]=[C:2]>>[C:1][C:2]')"><i class="bi bi-play-fill"></i></button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Dehydration (Alcohol &rarr; Alkene)</strong></td>
+                                <td class="text-monospace text-muted small">[CH2:1][OH]>>[CH:1]=[CH2]</td>
+                                <td>Removing water from a primary alcohol to form an alkene.</td>
+                                <td class="text-center"><button class="btn btn-sm btn-outline-primary" title="Try It" onclick="fillSimAndRun('CCO', '[CH2:1][OH]>>[CH:1]=[CH2]')"><i class="bi bi-play-fill"></i></button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Esterification (Multi-Reactant)</strong></td>
+                                <td class="text-monospace text-muted small">[CX3:1](=[O:2])[OX2H1].[OX2H1:3][CX4:4]>>[CX3:1](=[O:2])[OX2:3][CX4:4]</td>
+                                <td>Combining a Carboxylic Acid and an Alcohol to form an Ester.</td>
+                                <td class="text-center"><button class="btn btn-sm btn-outline-primary" title="Try It" onclick="fillSimAndRun('CC(=O)O.CCO', '[CX3:1](=[O:2])[OX2H1].[OX2H1:3][CX4:4]>>[CX3:1](=[O:2])[OX2:3][CX4:4]')"><i class="bi bi-play-fill"></i></button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    function fillSimAndRun(reactant, reaction) {
+        document.getElementById('sim-reactant').value = reactant;
+        document.getElementById('sim-reaction').value = reaction;
+        document.getElementById('simulator-form').dispatchEvent(new Event('submit', { cancelable: true }));
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    async function runSimulator(e) {
+        e.preventDefault();
+        const btn = document.getElementById('sim-btn');
+        const errorDiv = document.getElementById('sim-error');
+        const resultsDiv = document.getElementById('sim-results');
+        const displayDiv = document.getElementById('sim-display');
+
+        const reactant = document.getElementById('sim-reactant').value.trim();
+        const reaction = document.getElementById('sim-reaction').value.trim();
+
+        btn.disabled = true;
+        btn.innerHTML = '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Running...';
+        errorDiv.classList.add('d-none');
+        resultsDiv.classList.add('d-none');
+
+        try {
+            const res = await fetch('{{ url_for("simulate_reaction") }}', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ reactant, reaction })
+            });
+            const data = await res.json();
+
+            if (!res.ok) {
+                throw new Error(data.error || 'Failed to simulate reaction');
+            }
+
+            if (data.num_paths === 0) {
+                errorDiv.textContent = "Reaction SMARTS pattern did not match the reactant(s).";
+                errorDiv.classList.remove('d-none');
+            } else {
+                let html = '';
+                
+                // Render all reactants separated by '+'
+                data.reactants.forEach((r, idx) => {
+                    html += `
+                        <div class="text-center">
+                            <img src="data:image/png;base64,${r.img}" alt="Reactant ${idx+1}" class="img-fluid border rounded bg-light" style="max-width: 200px;">
+                            <div class="mt-2 text-muted small word-wrap">${r.smiles}</div>
+                            <div class="fw-bold">Reactant ${idx+1}</div>
+                        </div>
+                    `;
+                    if (idx < data.reactants.length - 1) {
+                        html += `<div class="fs-3 fw-bold text-secondary">+</div>`;
+                    }
+                });
+
+                html += `<div class="fs-1 text-primary fw-bold mx-2">&rarr;</div>`;
+
+                // Display first reaction path for simplicity
+                const pathProducts = data.products[0];
+                
+                pathProducts.forEach((prod, idx) => {
+                    html += `
+                        <div class="text-center">
+                            <img src="data:image/png;base64,${prod.img}" alt="Product ${idx+1}" class="img-fluid border rounded bg-light" style="max-width: 200px;">
+                            <div class="mt-2 text-muted small text-break" style="max-width: 200px;">${prod.smiles}</div>
+                            <div class="fw-bold text-success">Product ${idx+1}</div>
+                        </div>
+                    `;
+                    if (idx < pathProducts.length - 1) {
+                        html += `<div class="fs-3 fw-bold text-secondary">+</div>`;
+                    }
+                });
+
+                displayDiv.innerHTML = html;
+                resultsDiv.classList.remove('d-none');
+            }
+
+        } catch (err) {
+            errorDiv.textContent = err.message;
+            errorDiv.classList.remove('d-none');
+        } finally {
+            btn.disabled = false;
+            btn.textContent = 'Simulate Reaction';
+        }
+    }
+</script>
+{% endblock %}
